@@ -1,0 +1,328 @@
+[
+  {
+    "id": "c6e48ef",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "boxed_width": {
+        "unit": "vw",
+        "size": 100,
+        "sizes": []
+      },
+      "min_height": {
+        "unit": "px",
+        "size": 610,
+        "sizes": []
+      },
+      "flex_justify_content": "center",
+      "flex_align_items": "center",
+      "flex_gap": {
+        "column": "0",
+        "row": "16",
+        "isLinked": false,
+        "unit": "px",
+        "size": 16
+      },
+      "background_background": "classic",
+      "background_image": {
+        "url": "http://69.6.243.198/wp-content/uploads/2025/07/hero-bg.webp",
+        "id": 21,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      },
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_position": "center center",
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "0",
+        "bottom": "80",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "esferas01",
+        "elType": "widget",
+        "widgetType": "image",
+        "settings": {
+          "image": {
+            "url": "http://69.6.243.198/wp-content/uploads/2025/07/hero-esferas.webp",
+            "id": 22,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "_position": "absolute",
+          "_offset_x": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+          },
+          "_offset_y": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+          },
+          "width": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+          },
+          "_css_classes": "banner-esferas"
+        },
+        "elements": []
+      },
+      {
+        "id": "c69ad21",
+        "elType": "widget",
+        "widgetType": "image",
+        "settings": {
+          "image": {
+            "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/jacobs-logo.webp",
+            "id": 24,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "width": {
+            "unit": "px",
+            "size": 140,
+            "sizes": []
+          },
+          "width_tablet": {
+            "unit": "px",
+            "size": 120,
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "px",
+            "size": 100,
+            "sizes": []
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "jctxt01",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "JACOBS COMMUNICATION",
+          "header_size": "p",
+          "align": "center",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Lexend",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+          },
+          "typography_font_weight": "300",
+          "typography_letter_spacing": {
+            "unit": "px",
+            "size": 7,
+            "sizes": []
+          },
+          "typography_text_transform": "uppercase"
+        },
+        "elements": []
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "castingsec",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "background_background": "classic",
+      "background_color": "#ffffff",
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      }
+    },
+    "elements": [
+      {
+        "id": "castinghtml",
+        "elType": "widget",
+        "widgetType": "html",
+        "settings": {
+          "html": "\n<style>\n.jc-casting{font-family:'Lexend',sans-serif}\n/* ── filter section ── */\n.jc-fs{padding:48px 40px 32px;background:#fff;text-align:center}\n.jc-fl{font-size:15px;font-weight:500;color:#04083A;margin:0 0 16px;\n       display:block;font-family:'Lexend',sans-serif}\n.jc-fr{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;\n       max-width:960px;margin:0 auto}\n.jc-filter-btn{\n  padding:9px 22px;border-radius:50px;\n  border:1.5px solid #04083A;background:transparent;\n  color:#04083A;font-family:'Lexend',sans-serif;\n  font-size:13px;font-weight:400;cursor:pointer;\n  transition:background .2s,color .2s,border-color .2s;line-height:1}\n.jc-filter-btn:hover,.jc-filter-btn.active{\n  background:#CE26A1;border-color:#CE26A1;color:#fff}\n/* ── team heading bar ── */\n.jc-th{\n  background:linear-gradient(90deg,#0088A0 0%,#04083A 100%);\n  text-align:center;padding:22px 20px;color:#fff;\n  font-family:'Lexend',sans-serif;font-size:26px;font-weight:700;\n  margin:0;display:block;width:100%;box-sizing:border-box}\n/* ── grid wrapper ── */\n.jc-gs{padding:50px 40px;background:#fff}\n.jc-gc{max-width:1240px;margin:0 auto}\n/* USA: 4 cols, Brazil: 6 cols */\n.jc-grid-usa{display:grid;grid-template-columns:repeat(4,1fr);gap:44px 28px}\n.jc-grid-bra{display:grid;grid-template-columns:repeat(6,1fr);gap:44px 20px}\n@media(max-width:1100px){\n  .jc-grid-usa{grid-template-columns:repeat(3,1fr)}\n  .jc-grid-bra{grid-template-columns:repeat(4,1fr)}}\n@media(max-width:767px){\n  .jc-grid-usa,.jc-grid-bra{grid-template-columns:repeat(2,1fr)}\n  .jc-fs{padding:32px 20px 24px}\n  .jc-gs{padding:32px 16px}}\n/* ── creator card ── */\n.jc-c{text-align:center}\n.jc-c.hidden{display:none!important}\n.jc-av{\n  width:150px;height:150px;border-radius:50%;\n  overflow:hidden;margin:0 auto 12px;background:#eee}\n.jc-av img{width:100%;height:100%;object-fit:cover;display:block}\n.jc-av-init{\n  background:linear-gradient(135deg,#0088A0 0%,#04083A 100%);\n  display:flex;align-items:center;justify-content:center}\n.jc-av-init span{\n  color:#fff;font-size:36px;font-weight:700;\n  font-family:'Lexend',sans-serif;line-height:1;user-select:none}\n.jc-cn{\n  font-size:14px;font-weight:600;color:#04083A;\n  margin:0 0 8px;line-height:1.3;font-family:'Lexend',sans-serif}\n.jc-cl{display:flex;gap:7px;justify-content:center}\n.jc-si{\n  width:30px;height:30px;border-radius:50%;\n  display:flex;align-items:center;justify-content:center;\n  text-decoration:none;flex-shrink:0;transition:opacity .2s}\n.jc-si:hover{opacity:.75}\n.jc-si.ig{background:#CE26A1}\n.jc-si.tt{background:#CE26A1}\n</style>\n<div class=\"jc-casting\"><div class=\"jc-fs\"><span class=\"jc-fl\">Filter by:</span><div class=\"jc-fr\"><button class=\"jc-filter-btn active\" data-filter=\"all\">All</button>\n<button class=\"jc-filter-btn\" data-filter=\"beauty\">Beauty</button>\n<button class=\"jc-filter-btn\" data-filter=\"diversity\">Diversity</button>\n<button class=\"jc-filter-btn\" data-filter=\"entrepreneurship\">Entrepreneurship</button>\n<button class=\"jc-filter-btn\" data-filter=\"fashion\">Fashion</button>\n<button class=\"jc-filter-btn\" data-filter=\"fitness\">Fitness</button>\n<button class=\"jc-filter-btn\" data-filter=\"hair\">Hair</button>\n<button class=\"jc-filter-btn\" data-filter=\"humor\">Humor</button>\n<button class=\"jc-filter-btn\" data-filter=\"lifestyle\">Lifestyle</button>\n<button class=\"jc-filter-btn\" data-filter=\"makeup\">Makeup</button>\n<button class=\"jc-filter-btn\" data-filter=\"motherhood\">Motherhood</button>\n<button class=\"jc-filter-btn\" data-filter=\"self-care\">Self-care</button></div></div><div class=\"jc-th\">Meet #TeamJacobsUSA</div><div class=\"jc-gs\"><div class=\"jc-gc\"><div class=\"jc-grid-usa\"><div class=\"jc-c\" data-cat=\"beauty\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>CB</span></div><p class=\"jc-cn\">Camilli Brito</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Camilli Brito\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Camilli Brito\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"lifestyle\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>JP</span></div><p class=\"jc-cn\">Julia Petrarca</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Julia Petrarca\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Julia Petrarca\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"fitness\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>FL</span></div><p class=\"jc-cn\">Fabiana Lima</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Fabiana Lima\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Fabiana Lima\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"entrepreneurship\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>MS</span></div><p class=\"jc-cn\">Martha Sachser</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Martha Sachser\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Martha Sachser\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"fashion\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>MR</span></div><p class=\"jc-cn\">Marcela Regina</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Marcela Regina\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Marcela Regina\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"beauty\"><div class=\"jc-av\"><img src=\"http://69.6.243.198/wp-content/uploads/2025/07/Marina-Gregory.png\" alt=\"Marina Gregory\" loading=\"lazy\"></div><p class=\"jc-cn\">Marina Gregory</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Marina Gregory\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Marina Gregory\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"lifestyle\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>PL</span></div><p class=\"jc-cn\">Pamela Lima</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Pamela Lima\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Pamela Lima\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div></div></div></div><div class=\"jc-th\">Meet #TeamJacobsBrazil</div><div class=\"jc-gs\"><div class=\"jc-gc\"><div class=\"jc-grid-bra\"><div class=\"jc-c\" data-cat=\"lifestyle\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>AC</span></div><p class=\"jc-cn\">Amanda Camolesi</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Amanda Camolesi\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Amanda Camolesi\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"fitness\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>AT</span></div><p class=\"jc-cn\">Ariel Tellez</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Ariel Tellez\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Ariel Tellez\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"beauty\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>BA</span></div><p class=\"jc-cn\">Bea Azevedo</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Bea Azevedo\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Bea Azevedo\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"fashion\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>BO</span></div><p class=\"jc-cn\">Becca Olina</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Becca Olina\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Becca Olina\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"beauty\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>BB</span></div><p class=\"jc-cn\">Bianca Bueno</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Bianca Bueno\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Bianca Bueno\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"lifestyle\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>BO</span></div><p class=\"jc-cn\">Bia Oliveira</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Bia Oliveira\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Bia Oliveira\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"diversity\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>BM</span></div><p class=\"jc-cn\">Bruna Moreira</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Bruna Moreira\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Bruna Moreira\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"hair\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>CN</span></div><p class=\"jc-cn\">Camila Nunes</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Camila Nunes\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Camila Nunes\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"beauty\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>CZ</span></div><p class=\"jc-cn\">Carol Zenzeluk</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Carol Zenzeluk\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Carol Zenzeluk\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"diversity\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>DD</span></div><p class=\"jc-cn\">Dailane do Carmo</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Dailane do Carmo\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Dailane do Carmo\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"lifestyle\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>DB</span></div><p class=\"jc-cn\">Dandara Barbosa</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Dandara Barbosa\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Dandara Barbosa\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"fashion\"><div class=\"jc-av jc-av-init\" aria-hidden=\"true\"><span>DS</span></div><p class=\"jc-cn\">Dani Soarez</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Dani Soarez\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Dani Soarez\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"beauty\"><div class=\"jc-av\"><img src=\"http://69.6.243.198/wp-content/uploads/2025/07/Marina-Gregory.png\" alt=\"Marina Gregory\" loading=\"lazy\"></div><p class=\"jc-cn\">Marina Gregory</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Marina Gregory\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Marina Gregory\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"fashion\"><div class=\"jc-av\"><img src=\"http://69.6.243.198/wp-content/uploads/2025/07/Marina_Rodrigues.png\" alt=\"Marina Rodrigues\" loading=\"lazy\"></div><p class=\"jc-cn\">Marina Rodrigues</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Marina Rodrigues\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Marina Rodrigues\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"humor\"><div class=\"jc-av\"><img src=\"http://69.6.243.198/wp-content/uploads/2025/07/Matheus-Freire.png\" alt=\"Matheus Freire\" loading=\"lazy\"></div><p class=\"jc-cn\">Matheus Freire</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Matheus Freire\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Matheus Freire\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"lifestyle\"><div class=\"jc-av\"><img src=\"http://69.6.243.198/wp-content/uploads/2025/07/Nathalia-Nogueira.png\" alt=\"Nath Nogueira\" loading=\"lazy\"></div><p class=\"jc-cn\">Nath Nogueira</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Nath Nogueira\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Nath Nogueira\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div><div class=\"jc-c\" data-cat=\"fitness\"><div class=\"jc-av\"><img src=\"http://69.6.243.198/wp-content/uploads/2025/07/Nathalla-Gois.png\" alt=\"Nathalla Gois\" loading=\"lazy\"></div><p class=\"jc-cn\">Nathalla Gois</p><div class=\"jc-cl\"><a href=\"https://jacobscomunicacao.com\" class=\"jc-si ig\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"Instagram de Nathalla Gois\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"/></svg></a><a href=\"https://jacobscomunicacao.com\" class=\"jc-si tt\"    target=\"_blank\" rel=\"noopener noreferrer\"    aria-label=\"TikTok de Nathalla Gois\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.83a8.27 8.27 0 0 0 4.84 1.56V6.93a4.85 4.85 0 0 1-1.07-.24z\"/></svg></a></div></div></div></div></div></div><script>\n(function(){\n  var btns  = document.querySelectorAll('.jc-filter-btn');\n  var cards = document.querySelectorAll('.jc-c');\n  btns.forEach(function(b){\n    b.addEventListener('click', function(){\n      btns.forEach(function(x){ x.classList.remove('active'); });\n      this.classList.add('active');\n      var f = this.dataset.filter;\n      cards.forEach(function(c){\n        if(f === 'all' || c.dataset.cat === f){\n          c.classList.remove('hidden');\n        } else {\n          c.classList.add('hidden');\n        }\n      });\n    });\n  });\n})();\n</script>"
+        },
+        "elements": []
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "0342a5a",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1280,
+        "sizes": []
+      },
+      "min_height": {
+        "unit": "px",
+        "size": 217,
+        "sizes": []
+      },
+      "flex_justify_content": "center",
+      "flex_align_items": "center",
+      "flex_gap": {
+        "column": "0",
+        "row": "30",
+        "isLinked": false,
+        "unit": "px",
+        "size": 0
+      },
+      "background_background": "gradient",
+      "background_color": "#0088A0",
+      "background_color_b": "#040636",
+      "background_gradient_angle": {
+        "unit": "deg",
+        "size": 90,
+        "sizes": []
+      },
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding": {
+        "unit": "px",
+        "top": "50",
+        "right": "20",
+        "bottom": "50",
+        "left": "20",
+        "isLinked": false
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "40",
+        "right": "10",
+        "bottom": "40",
+        "left": "10",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "34daf04",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Connecting Brands and Influencers",
+          "align": "center",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Lexend",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 25,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+          },
+          "typography_font_weight": "800",
+          "typography_text_transform": "uppercase",
+          "align_mobile": "center"
+        },
+        "elements": []
+      },
+      {
+        "id": "28509e5",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": {
+          "text": "TALK TO US",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Lexend",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_letter_spacing": {
+            "unit": "px",
+            "size": 2,
+            "sizes": []
+          },
+          "button_text_color": "#FFFFFF",
+          "background_color": "#CE26A1",
+          "hover_color": "#FFFFFF",
+          "button_background_hover_color": "#D646BB",
+          "border_radius": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "text_padding": {
+            "unit": "px",
+            "top": "15",
+            "right": "50",
+            "bottom": "15",
+            "left": "50",
+            "isLinked": false
+          },
+          "_element_width": "initial",
+          "_element_custom_width": {
+            "unit": "px",
+            "size": 320,
+            "sizes": []
+          },
+          "_flex_align_self_mobile": "center",
+          "__dynamic__": {
+            "link": "[elementor-tag id=\"26311d3\" name=\"popup\" settings=\"%7B%22popup%22%3A%22840%22%7D\"]"
+          }
+        },
+        "elements": []
+      }
+    ],
+    "isInner": false
+  }
+]

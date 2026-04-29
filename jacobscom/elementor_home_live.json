@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "a7bf41f",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "vw",
+        "size": 100,
+        "sizes": []
+      },
+      "boxed_width_tablet": {
+        "unit": "vw",
+        "size": "",
+        "sizes": []
+      },
+      "boxed_width_mobile": {
+        "unit": "vw",
+        "size": "",
+        "sizes": []
+      },
+      "min_height": {
+        "unit": "px",
+        "size": 610,
+        "sizes": []
+      },
+      "flex_justify_content": "center",
+      "flex_align_items": "center",
+      "flex_gap": {
+        "column": "0",
+        "row": "0",
+        "isLinked": false,
+        "unit": "px",
+        "size": 0
+      },
+      "background_background": "classic",
+      "background_image": {
+        "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/hero-bg.webp",
+        "id": 21,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      },
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "background_position": "center center",
+      "min_height_mobile": {
+        "unit": "vh",
+        "size": 60,
+        "sizes": []
+      }
+    },
+    "elements": [
+      {
+        "id": "b7f7e21",
+        "elType": "widget",
+        "settings": {
+          "image": {
+            "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/hero-esferas.webp",
+            "id": 22,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "width": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+          },
+          "_animation": "zoomIn",
+          "_animation_delay": 1500
+        },
+        "elements": [],
+        "widgetType": "image"
+      },
+      {
+        "id": "e414543",
+        "elType": "widget",
+        "settings": {
+          "image": {
+            "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/jacobs-logo.webp",
+            "id": 24,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "_position": "absolute",
+          "_offset_x": {
+            "unit": "px",
+            "size": "",
+            "sizes": []
+          },
+          "_offset_y": {
+            "unit": "px",
+            "size": 70,
+            "sizes": []
+          },
+          "_offset_y_tablet": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "_offset_y_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "motion_fx_scale_speed": {
+            "unit": "px",
+            "size": 2,
+            "sizes": []
+          },
+          "_animation": "zoomInLeft",
+          "width_mobile": {
+            "unit": "px",
+            "size": 300,
+            "sizes": []
+          }
+        },
+        "elements": [],
+        "widgetType": "image"
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "64e0cda",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "boxed_width": {
+        "unit": "px",
+        "size": 1280,
+        "sizes": []
+      },
+      "flex_gap_mobile": {
+        "column": "0",
+        "row": "50",
+        "isLinked": false,
+        "unit": "px",
+        "size": 0
+      },
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding": {
+        "unit": "px",
+        "top": "70",
+        "right": "0",
+        "bottom": "61",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "30",
+        "right": "0",
+        "bottom": "60",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "d81f9da",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 50
+          },
+          "flex_justify_content": "center",
+          "flex_gap": {
+            "column": "0",
+            "row": "28",
+            "isLinked": false,
+            "unit": "px",
+            "size": 0
+          }
+        },
+        "elements": [
+          {
+            "id": "f6b8233",
+            "elType": "widget",
+            "settings": {
+              "title": "Proudly born in Brazil. Boldly expanding to the world.",
+              "typography_typography": "custom",
+              "typography_font_family": "Lexend",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "typography_font_weight": "500",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.1,
+                "sizes": []
+              },
+              "typography_letter_spacing": {
+                "unit": "px",
+                "size": -3,
+                "sizes": []
+              },
+              "title_color": "#CE26A1",
+              "_element_width": "initial",
+              "_element_custom_width": {
+                "unit": "px",
+                "size": 690,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "0ec4e9d",
+            "elType": "widget",
+            "settings": {
+              "editor": "<span style=\"font-weight: 800;\">Much more than just creators,\nwe are #TeamJacobs.</span>\nWe empower influencers to grow with purpose and confidence—amplifying their voice, vision, and value.\nWe connect brands with creators who go beyond promotion and inspire genuine connection and trust. Together, we craft campaigns that move people and deliver lasting results.",
+              "typography_typography": "custom",
+              "typography_font_family": "Lexend",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 26,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "300",
+              "text_color": "#04083A",
+              "_element_width": "initial",
+              "_element_custom_width": {
+                "unit": "px",
+                "size": 530,
+                "sizes": []
+              },
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.3,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "b766d7a",
+            "elType": "widget",
+            "settings": {
+              "text": "TALK TO US",
+              "align": "justify",
+              "typography_typography": "custom",
+              "typography_font_family": "Lexend",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 20,
+                "sizes": []
+              },
+              "typography_font_weight": "300",
+              "typography_letter_spacing": {
+                "unit": "px",
+                "size": 1.5,
+                "sizes": []
+              },
+              "typography_letter_spacing_tablet": {
+                "unit": "custom",
+                "size": "",
+                "sizes": []
+              },
+              "typography_letter_spacing_mobile": {
+                "unit": "custom",
+                "size": "",
+                "sizes": []
+              },
+              "button_text_color": "#FFFFFF",
+              "background_color": "#D959C1",
+              "hover_color": "#FFFFFF",
+              "button_background_hover_color": "#D646BB",
+              "border_radius": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "text_padding": {
+                "unit": "px",
+                "top": "21",
+                "right": "0",
+                "bottom": "21",
+                "left": "0",
+                "isLinked": false
+              },
+              "_element_width": "initial",
+              "_element_custom_width": {
+                "unit": "px",
+                "size": 246,
+                "sizes": []
+              },
+              "_flex_align_self_mobile": "center",
+              "__dynamic__": {
+                "link": "[elementor-tag id=\"977244f\" name=\"popup\" settings=\"%7B%22popup%22%3A%22840%22%7D\"]"
+              }
+            },
+            "elements": [],
+            "widgetType": "button"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "6c76dda",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 50
+          },
+          "flex_justify_content": "center",
+          "flex_gap": {
+            "column": "",
+            "row": "",
+            "isLinked": true,
+            "unit": "px",
+            "size": null
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "568e583",
+            "elType": "widget",
+            "settings": {
+              "image": {
+                "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/Creators-home.png",
+                "id": 115,
+                "size": "",
+                "alt": "",
+                "source": "library"
+              },
+              "image_size": "full",
+              "_margin": {
+                "unit": "px",
+                "top": "15",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "image"
+          },
+          {
+            "id": "ce3f1fe",
+            "elType": "widget",
+            "settings": {
+              "image": {
+                "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/esferas-a.png",
+                "id": 117,
+                "size": "",
+                "alt": "",
+                "source": "library"
+              },
+              "image_size": "full",
+              "_position": "absolute",
+              "_offset_x": {
+                "unit": "px",
+                "size": -12,
+                "sizes": []
+              },
+              "_offset_y": {
+                "unit": "px",
+                "size": -30,
+                "sizes": []
+              },
+              "_offset_y_end": {
+                "unit": "px",
+                "size": "",
+                "sizes": []
+              },
+              "_css_classes": "infinity-float"
+            },
+            "elements": [],
+            "widgetType": "image"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "f191ff6",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1280,
+        "sizes": []
+      },
+      "min_height": {
+        "unit": "px",
+        "size": 762,
+        "sizes": []
+      },
+      "flex_align_items": "center",
+      "flex_gap": {
+        "column": "0",
+        "row": "40",
+        "isLinked": false,
+        "unit": "px",
+        "size": 0
+      },
+      "background_background": "gradient",
+      "background_color": "#040537",
+      "background_color_b": "#0088A0",
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "80",
+        "right": "15",
+        "bottom": "50",
+        "left": "15",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "48e1e86",
+        "elType": "widget",
+        "settings": {
+          "title": "From trends to trust — we make influencers your best marketers.",
+          "typography_typography": "custom",
+          "typography_font_family": "Lexend",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "500",
+          "title_color": "#FFFFFF"
+        },
+        "elements": [],
+        "widgetType": "heading"
+      },
+      {
+        "id": "5c3496a",
+        "elType": "container",
+        "settings": {
+          "container_type": "grid",
+          "presetTitle": "Grade",
+          "presetIcon": "eicon-container-grid",
+          "content_width": "full",
+          "width_tablet": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 4,
+            "sizes": []
+          },
+          "grid_columns_grid_mobile": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_rows_grid": {
+            "unit": "fr",
+            "size": 1,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "52",
+            "row": "0",
+            "isLinked": false,
+            "unit": "px"
+          },
+          "grid_gaps_mobile": {
+            "column": "10",
+            "row": "10",
+            "isLinked": true,
+            "unit": "px"
+          },
+          "padding_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "f3b2aba",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_align_items": "center",
+              "flex_gap": {
+                "column": "0",
+                "row": "0",
+                "isLinked": false,
+                "unit": "px",
+                "size": 0
+              },
+              "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "03b0f68",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/Loreal-case.png",
+                    "id": 131,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                  },
+                  "image_size": "full",
+                  "opacity_hover": {
+                    "unit": "px",
+                    "size": 0.9,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              },
+              {
+                "id": "c90ffdc",
+                "elType": "widget",
+                "settings": {
+                  "title": "L’OREAL",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Lexend",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "title_color": "#FFFFFF",
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-20",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_padding": {
+                    "unit": "px",
+                    "top": "20",
+                    "right": "0",
+                    "bottom": "20",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_element_width": "initial",
+                  "_element_custom_width": {
+                    "unit": "px",
+                    "size": 216,
+                    "sizes": []
+                  },
+                  "_flex_align_self": "center",
+                  "_background_background": "classic",
+                  "_background_color": "#D959C1"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "f086a9c",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_gap": {
+                "column": "0",
+                "row": "0",
+                "isLinked": false,
+                "unit": "px",
+                "size": 0
+              },
+              "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "98cdd2b",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/Budweiser-case.png",
+                    "id": 99,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                  },
+                  "image_size": "custom",
+                  "image_custom_dimension": {
+                    "width": "274",
+                    "height": ""
+                  },
+                  "opacity_hover": {
+                    "unit": "px",
+                    "size": 0.9,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              },
+              {
+                "id": "ffceab3",
+                "elType": "widget",
+                "settings": {
+                  "title": "BUDWEISER",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Lexend",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "title_color": "#FFFFFF",
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-20",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_padding": {
+                    "unit": "px",
+                    "top": "20",
+                    "right": "0",
+                    "bottom": "20",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_element_width": "initial",
+                  "_element_custom_width": {
+                    "unit": "px",
+                    "size": 216,
+                    "sizes": []
+                  },
+                  "_flex_align_self": "center",
+                  "_background_background": "classic",
+                  "_background_color": "#D959C1"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "45b762d",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_gap": {
+                "column": "0",
+                "row": "0",
+                "isLinked": false,
+                "unit": "px",
+                "size": 0
+              },
+              "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "330a6f8",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/Mac-case.png",
+                    "id": 133,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                  },
+                  "image_size": "custom",
+                  "opacity_hover": {
+                    "unit": "px",
+                    "size": 0.9,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              },
+              {
+                "id": "5e742ba",
+                "elType": "widget",
+                "settings": {
+                  "title": "MAC",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Lexend",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "title_color": "#FFFFFF",
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-20",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_padding": {
+                    "unit": "px",
+                    "top": "20",
+                    "right": "0",
+                    "bottom": "20",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_element_width": "initial",
+                  "_element_custom_width": {
+                    "unit": "px",
+                    "size": 216,
+                    "sizes": []
+                  },
+                  "_flex_align_self": "center",
+                  "_background_background": "classic",
+                  "_background_color": "#D959C1"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "170ec79",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_gap": {
+                "column": "0",
+                "row": "0",
+                "isLinked": false,
+                "unit": "px",
+                "size": 0
+              },
+              "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "a77784b",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/BurgerKing-case.png",
+                    "id": 101,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                  },
+                  "image_size": "custom",
+                  "image_custom_dimension": {
+                    "width": "274",
+                    "height": "487"
+                  },
+                  "opacity_hover": {
+                    "unit": "px",
+                    "size": 0.9,
+                    "sizes": []
+                  },
+                  "css_filters_hover_blur": {
+                    "unit": "px",
+                    "size": 10,
+                    "sizes": []
+                  },
+                  "css_filters_hover_brightness": {
+                    "unit": "px",
+                    "size": 185,
+                    "sizes": []
+                  },
+                  "css_filters_hover_saturate": {
+                    "unit": "px",
+                    "size": 17,
+                    "sizes": []
+                  },
+                  "css_filters_hover_hue": {
+                    "unit": "px",
+                    "size": 184,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              },
+              {
+                "id": "e8a31f3",
+                "elType": "widget",
+                "settings": {
+                  "title": "BURGER KING",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Lexend",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "title_color": "#FFFFFF",
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-20",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_padding": {
+                    "unit": "px",
+                    "top": "20",
+                    "right": "0",
+                    "bottom": "20",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_element_width": "initial",
+                  "_element_custom_width": {
+                    "unit": "px",
+                    "size": 216,
+                    "sizes": []
+                  },
+                  "_flex_align_self": "center",
+                  "_background_background": "classic",
+                  "_background_color": "#D959C1"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "2f6c8ea",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1280,
+        "sizes": []
+      },
+      "min_height": {
+        "unit": "px",
+        "size": 63,
+        "sizes": []
+      },
+      "flex_justify_content": "center",
+      "flex_align_items": "center",
+      "background_background": "gradient",
+      "background_color": "#0088A0",
+      "background_color_b": "#040636",
+      "background_gradient_angle": {
+        "unit": "deg",
+        "size": 90,
+        "sizes": []
+      },
+      "margin": {
+        "unit": "px",
+        "top": "26",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      }
+    },
+    "elements": [
+      {
+        "id": "a1baf2e",
+        "elType": "widget",
+        "settings": {
+          "title": "OUR CREATORS",
+          "typography_typography": "custom",
+          "typography_font_family": "Lexend",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 32,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 22,
+            "sizes": []
+          },
+          "typography_font_weight": "500",
+          "title_color": "#FFFFFF",
+          "_background_color": "#0088A0",
+          "_background_color_b": "#040636",
+          "_background_gradient_angle": {
+            "unit": "deg",
+            "size": 90,
+            "sizes": []
+          }
+        },
+        "elements": [],
+        "widgetType": "heading"
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "8b613bb",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1380,
+        "sizes": []
+      },
+      "flex_align_items": "center",
+      "flex_gap": {
+        "column": "0",
+        "row": "42",
+        "isLinked": false,
+        "unit": "px",
+        "size": 0
+      },
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding": {
+        "unit": "px",
+        "top": "60",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "50",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "9bb6c12",
+        "elType": "widget",
+        "settings": {
+          "template_id": "990",
+          "slides_to_show": "5",
+          "post_query_post_type": "post_creators",
+          "post_query_order": "asc",
+          "infinite": "",
+          "navigation_previous_icon": {
+            "value": {
+              "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/arrow-left.svg",
+              "id": 414
+            },
+            "library": "svg"
+          },
+          "navigation_previous_icon_horizontal_position": {
+            "unit": "px",
+            "size": -20,
+            "sizes": []
+          },
+          "navigation_next_icon": {
+            "value": {
+              "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/arrow-right.svg",
+              "id": 415
+            },
+            "library": "svg"
+          },
+          "navigation_next_icon_horizontal_position": {
+            "unit": "px",
+            "size": -20,
+            "sizes": []
+          },
+          "pagination": "",
+          "image_spacing_custom": {
+            "unit": "px",
+            "size": 0,
+            "sizes": []
+          },
+          "arrows_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+          },
+          "navigation_previous_icon_horizontal_position_mobile": {
+            "unit": "px",
+            "size": 30,
+            "sizes": []
+          },
+          "navigation_next_icon_horizontal_position_mobile": {
+            "unit": "px",
+            "size": 30,
+            "sizes": []
+          }
+        },
+        "elements": [],
+        "widgetType": "loop-carousel"
+      },
+      {
+        "id": "475e88e",
+        "elType": "widget",
+        "settings": {
+          "text": "SEE MORE",
+          "align": "justify",
+          "typography_typography": "custom",
+          "typography_font_family": "Lexend",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 20,
+            "sizes": []
+          },
+          "typography_font_weight": "300",
+          "typography_letter_spacing": {
+            "unit": "px",
+            "size": 1.5,
+            "sizes": []
+          },
+          "typography_letter_spacing_tablet": {
+            "unit": "custom",
+            "size": "",
+            "sizes": []
+          },
+          "typography_letter_spacing_mobile": {
+            "unit": "custom",
+            "size": "",
+            "sizes": []
+          },
+          "button_text_color": "#FFFFFF",
+          "background_color": "#D959C1",
+          "hover_color": "#FFFFFF",
+          "button_background_hover_color": "#D646BB",
+          "border_radius": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "text_padding": {
+            "unit": "px",
+            "top": "21",
+            "right": "0",
+            "bottom": "21",
+            "left": "0",
+            "isLinked": false
+          },
+          "_element_width": "initial",
+          "_element_custom_width": {
+            "unit": "px",
+            "size": 246,
+            "sizes": []
+          },
+          "_flex_align_self_mobile": "center",
+          "__dynamic__": [],
+          "link": {
+            "url": "https://jacobscommunication.com/our-creators/",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+          }
+        },
+        "elements": [],
+        "widgetType": "button"
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "e2ceba8",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1280,
+        "sizes": []
+      },
+      "min_height": {
+        "unit": "px",
+        "size": 63,
+        "sizes": []
+      },
+      "flex_justify_content": "center",
+      "flex_align_items": "center",
+      "background_background": "gradient",
+      "background_color": "#0088A0",
+      "background_color_b": "#040636",
+      "background_gradient_angle": {
+        "unit": "deg",
+        "size": 90,
+        "sizes": []
+      },
+      "margin": {
+        "unit": "px",
+        "top": "80",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "0",
+        "right": "10",
+        "bottom": "0",
+        "left": "10",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "276956d",
+        "elType": "widget",
+        "settings": {
+          "title": "CHOSEN BY BRANDS. ENABLED BY CREATORS",
+          "align_mobile": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Lexend",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 32,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 21,
+            "sizes": []
+          },
+          "typography_font_weight": "500",
+          "title_color": "#FFFFFF",
+          "_background_color": "#0088A0",
+          "_background_color_b": "#040636",
+          "_background_gradient_angle": {
+            "unit": "deg",
+            "size": 90,
+            "sizes": []
+          }
+        },
+        "elements": [],
+        "widgetType": "heading"
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "5105c73",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1280,
+        "sizes": []
+      },
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding": {
+        "unit": "px",
+        "top": "50",
+        "right": "0",
+        "bottom": "50",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "50",
+        "right": "10",
+        "bottom": "50",
+        "left": "10",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "a439ee9",
+        "elType": "widget",
+        "settings": {
+          "image": {
+            "url": "https://jacobscommunication.com/wp-content/uploads/2025/07/brands.webp",
+            "id": 96,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "image_size": "full"
+        },
+        "elements": [],
+        "widgetType": "image"
+      }
+    ],
+    "isInner": false
+  }
+]
