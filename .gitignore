@@ -28,6 +28,12 @@ node_modules/
 # Arquivos de debug WordPress
 wp-content/debug.log
 
+# Documentação interna (não publicar sem solicitação explícita)
+RELATORIO-*.md
+relatorio-*.md
+docs-internos/
+*.interno.md
+
 # Arquivos de editor
 .idea/
 .vscode/settings.json
