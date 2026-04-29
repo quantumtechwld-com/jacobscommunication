@@ -1,0 +1,6 @@
+JACOBS 
+jACOBS
+[TOKEN_REMOVIDO - usar variável de ambiente ou 1Password]
+
+
+https://www.figma.com/design/fj7APL1nsBa88mXVr1pPj2/Jacob-Website-English?node-id=72-26&p=f&t=5NnjJpW6UDzhuiTX-0

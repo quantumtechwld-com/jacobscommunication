@@ -1,0 +1,33 @@
+# Jacobs Internacional — .gitignore
+
+# Backups e dumps (não versionar arquivos pesados)
+jacobscom/public_html.zip
+jacobscom/*.sql
+jacobscom/*.zip
+
+# Arquivos temporários
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# wp-config com credenciais (NUNCA versionar)
+wp-config.php
+wp-config-local.php
+
+# Uploads do WordPress (binários de usuário)
+wp-content/uploads/
+
+# Cache e builds
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+.cache/
+node_modules/
+
+# Arquivos de debug WordPress
+wp-content/debug.log
+
+# Arquivos de editor
+.idea/
+.vscode/settings.json
